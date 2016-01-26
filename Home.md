@@ -2,6 +2,7 @@
 
 This page is for tips and tricks for using Ebib, things that may be useful to others but haven't (yet) been added to Ebib. Anyone is welcome to edit this page and add tips.
 
+
 ## Attach PDF from ebib to email in mu4e/gnusHeader 2 ##
 
 Contributed by [mardukbp](https://github.com/mardukbp).
