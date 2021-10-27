@@ -6,7 +6,7 @@ This page is for tips and tricks for using Ebib, things that may be useful to ot
 
 Contributed by [wangtianshu](https://github.com/tshu-w).
 
-Zotero translation server lets you use [Zotero translators](https://www.zotero.org/support/translators) without the Zotero client which support retrieve metadata from a lot of websites or identifiers (DOI, ISBN, PMID, arXiv ID). To use it, you should have an available Zotero translation server
+Zotero translation server lets you use [Zotero translators](https://www.zotero.org/support/translators) without the Zotero client which support retrieve metadata from a lot of websites or identifiers (DOI, ISBN, PMID, arXiv ID). To use it, you should have an available Zotero translation server.
 
 ```emacs-lisp
   (defcustom ebib-zotero-translation-server "http://127.0.0.1:1969"
