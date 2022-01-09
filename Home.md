@@ -175,3 +175,8 @@ The function `ebib-show-from-org-subtree` extracts all references (links to Ebib
            (push (match-string-no-properties 1) res)))))
     res))
 ```
+
+## Import files directly from the internet
+
+I often find pdf files of papers or books I want to read online. The standard workflow for saving them in ebib is to create an entry, download the file somewhere, then go the entry and `ebib-import-file`. This is a hassle. Instead, just turn on `url-handler-mode` (<kbd>M-x</kbd><kbd>url-handler-mode</kbd>). Emacs will treat urls as files in things like read-file prompts, so you can just copy the url
+o
