@@ -180,3 +180,10 @@ The function `ebib-show-from-org-subtree` extracts all references (links to Ebib
 
 I often find pdf files of papers or books I want to read online. The standard workflow for saving them in ebib is to create an entry, download the file somewhere, then go the entry and `ebib-import-file`. This is a hassle. Instead, just turn on `url-handler-mode` (<kbd>M-x</kbd><kbd>url-handler-mode</kbd>). Emacs will treat urls as files in things like read-file prompts, so you can just copy the url
 of the pdf and enter it directly into `ebib-file-import`.
+
+## Show only non-empty fields in the display of entries
+
+If, by default, you only want to show the non-empty fields in the entry view, starting with Ebib version 2.48 you can  `(setq ebib-hidden-fields t)`. This works by treating all fields as hidden, so they are only displayed when they have a value (see details in http://joostkremers.github.io/ebib/ebib-manual.html#hidden-fields). 
+When you want to display all fields, press "H" in the index buffer.
+
+Versions of Ebib before 2.48 don't allow `t` for `ebib-hidden-fields`. If you can't upgrade your version of Ebib, you'd need to add all fields to `ebib-hidden-fields` (to ensure all fields are treated as hidden).
